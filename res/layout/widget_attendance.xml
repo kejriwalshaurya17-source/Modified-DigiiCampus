@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/widget_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="ProxyX" android:textColor="#c7d2fe" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@id/widget_today_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Today" android:textColor="#94a3b8" android:textSize="10sp" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="5dp" android:paddingBottom="3dp"
+        android:text="Today's lectures" android:textColor="#f8fafc" android:textSize="12sp" android:textStyle="bold" />
+    <TextView android:id="@+id/widget_row_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_row_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_row_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_row_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_row_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_row_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_row_7" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_row_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="3dp" android:paddingBottom="3dp" android:textColor="#e2e8f0" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+    <LinearLayout android:visibility="gone" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/widget_percent_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—%" />
+        <TextView android:id="@id/widget_lectures_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 / 0 lectures" />
+        <TextView android:id="@id/widget_bunk_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sync to update" />
+    </LinearLayout>
+</LinearLayout>

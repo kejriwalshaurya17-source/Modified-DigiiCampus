@@ -1,0 +1,66 @@
+.class public final Lkotlin/jvm/internal/z;
+.super Lkotlin/jvm/internal/A;
+.source "SourceFile"
+
+# interfaces
+.implements LV2/o;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Class;)V
+    .locals 6
+
+    sget-object v1, Lkotlin/jvm/internal/d;->NO_RECEIVER:Ljava/lang/Object;
+
+    const-string v3, "dataStore"
+
+    const-string v4, "getDataStore(Landroid/content/Context;)Landroidx/datastore/core/DataStore;"
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    move-object v2, p1
+
+    invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/A;-><init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 1
+
+    invoke-virtual {p0}, Lkotlin/jvm/internal/A;->getReflected()LV2/p;
+
+    move-result-object v0
+
+    check-cast v0, LV2/o;
+
+    check-cast v0, Lkotlin/jvm/internal/z;
+
+    invoke-virtual {v0}, Lkotlin/jvm/internal/z;->a()V
+
+    return-void
+.end method
+
+.method public final computeReflected()LV2/b;
+    .locals 1
+
+    sget-object v0, Lkotlin/jvm/internal/G;->a:Lkotlin/jvm/internal/H;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-object p0
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0}, Lkotlin/jvm/internal/z;->a()V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method

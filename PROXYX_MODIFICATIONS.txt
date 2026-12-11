@@ -1,0 +1,21 @@
+ProxyX decoded project - modification notes
+
+Requested scope retained:
+- Keep the existing app UI layout and existing application/package identity.
+- Use ProxyX as the visible app name (including localized app_name resources).
+- Keep the existing ProxyX / Made by Hacker startup attribution already present in the app's Compose startup UI.
+- Add a faint, non-interactive Made by Hacker footer overlay at the bottom of the MainActivity content, without altering the Compose layout.
+- Update the existing home-screen attendance widget to list today's date-filtered attendance records in period order, showing subject, time slot, and Present / Absent / Not marked.
+- Keep the existing Set Home Widget pin-request flow and its fallback guidance; the existing callback already calls AppWidgetManager.requestPinAppWidget where supported.
+
+Widget implementation:
+- Existing query reads attendance_records for today's yyyy-MM-dd date, ordered by periodNumber.
+- Existing provider filters CANCELLED records and retains PENDING records.
+- New WidgetRows helper displays up to eight records. Unused rows are hidden.
+- Existing hidden statistic TextView IDs remain in the layout because the original provider still updates them.
+
+Build status:
+- This is a modified APKTool-decoded project, not a compiled/signed APK.
+- APKTool/aapt are not installed in the execution environment and network access is unavailable to obtain them. Therefore no APK build or install-time test is claimed.
+- The Made by Hacker footer is injected once at the Activity content root, so it remains visible while the single-Activity Compose app navigates between screens. It has not been runtime-tested on a device.
+- The existing Set Home Widget action was found to have a requestPinAppWidget callback. Its device-specific behavior cannot be verified without installing and testing on an Android launcher.

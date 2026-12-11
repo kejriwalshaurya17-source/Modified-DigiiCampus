@@ -1,0 +1,350 @@
+.class public final Landroidx/compose/material/icons/filled/WifiOffKt;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field private static _wifiOff:Landroidx/compose/ui/graphics/vector/ImageVector;
+
+
+# direct methods
+.method public static final getWifiOff(Landroidx/compose/material/icons/Icons$Filled;)Landroidx/compose/ui/graphics/vector/ImageVector;
+    .locals 30
+
+    sget-object v0, Landroidx/compose/material/icons/filled/WifiOffKt;->_wifiOff:Landroidx/compose/ui/graphics/vector/ImageVector;
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v0}, Lkotlin/jvm/internal/o;->d(Ljava/lang/Object;)V
+
+    return-object v0
+
+    :cond_0
+    new-instance v1, Landroidx/compose/ui/graphics/vector/ImageVector$Builder;
+
+    move-object v13, v1
+
+    const/high16 v0, 0x41c00000    # 24.0f
+
+    invoke-static {v0}, Landroidx/compose/ui/unit/Dp;->constructor-impl(F)F
+
+    move-result v3
+
+    invoke-static {v0}, Landroidx/compose/ui/unit/Dp;->constructor-impl(F)F
+
+    move-result v4
+
+    const/16 v11, 0x60
+
+    const/4 v12, 0x0
+
+    const/4 v10, 0x0
+
+    const/high16 v5, 0x41c00000    # 24.0f
+
+    const/high16 v6, 0x41c00000    # 24.0f
+
+    const-wide/16 v7, 0x0
+
+    const/4 v9, 0x0
+
+    const-string v2, "Filled.WifiOff"
+
+    invoke-direct/range {v1 .. v12}, Landroidx/compose/ui/graphics/vector/ImageVector$Builder;-><init>(Ljava/lang/String;FFFFJIZILkotlin/jvm/internal/g;)V
+
+    invoke-static {}, Landroidx/compose/ui/graphics/vector/VectorKt;->getDefaultFillType()I
+
+    move-result v15
+
+    new-instance v0, Landroidx/compose/ui/graphics/SolidColor;
+
+    move-object/from16 v17, v0
+
+    sget-object v1, Landroidx/compose/ui/graphics/Color;->Companion:Landroidx/compose/ui/graphics/Color$Companion;
+
+    invoke-virtual {v1}, Landroidx/compose/ui/graphics/Color$Companion;->getBlack-0d7_KjU()J
+
+    move-result-wide v1
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v1, v2, v3}, Landroidx/compose/ui/graphics/SolidColor;-><init>(JLkotlin/jvm/internal/g;)V
+
+    sget-object v0, Landroidx/compose/ui/graphics/StrokeCap;->Companion:Landroidx/compose/ui/graphics/StrokeCap$Companion;
+
+    invoke-virtual {v0}, Landroidx/compose/ui/graphics/StrokeCap$Companion;->getButt-KaPHkGw()I
+
+    move-result v22
+
+    sget-object v0, Landroidx/compose/ui/graphics/StrokeJoin;->Companion:Landroidx/compose/ui/graphics/StrokeJoin$Companion;
+
+    invoke-virtual {v0}, Landroidx/compose/ui/graphics/StrokeJoin$Companion;->getBevel-LxFBmk8()I
+
+    move-result v23
+
+    const v0, 0x41b7eb85    # 22.99f
+
+    const/high16 v1, 0x41100000    # 9.0f
+
+    invoke-static {v0, v1}, Lk/c;->a(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    move-result-object v0
+
+    const v7, 0x410d70a4    # 8.84f
+
+    const v8, 0x4098f5c3    # 4.78f
+
+    const v3, 0x41993333    # 19.15f
+
+    const v4, 0x40a51eb8    # 5.16f
+
+    const v5, 0x415ccccd    # 13.8f
+
+    const v6, 0x4070a3d7    # 3.76f
+
+    move-object v2, v0
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveTo(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x402147ae    # 2.52f
+
+    invoke-virtual {v0, v1, v1}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineToRelative(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v7, 0x411a147b    # 9.63f
+
+    const v8, 0x406ccccd    # 3.7f
+
+    const v3, 0x405e147b    # 3.47f
+
+    const v4, -0x41d1eb85    # -0.17f
+
+    const v5, 0x40dfae14    # 6.99f
+
+    const v6, 0x3f866666    # 1.05f
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveToRelative(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const/high16 v1, -0x40000000    # -2.0f
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    const v3, 0x4197eb85    # 18.99f
+
+    const/high16 v4, 0x41500000    # 13.0f
+
+    invoke-static {v0, v2, v1, v3, v4}, Lk/b;->B(Landroidx/compose/ui/graphics/vector/PathBuilder;FFFF)V
+
+    const v7, -0x3f7051ec    # -4.49f
+
+    const v8, -0x3fdc28f6    # -2.56f
+
+    const v3, -0x405ae148    # -1.29f
+
+    const v4, -0x405ae148    # -1.29f
+
+    const v5, -0x3fca3d71    # -2.84f
+
+    const v6, -0x3ff7ae14    # -2.13f
+
+    move-object v2, v0
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveToRelative(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x4061eb85    # 3.53f
+
+    const v2, 0x3f75c28f    # 0.96f
+
+    const v3, -0x4087ae14    # -0.97f
+
+    invoke-static {v0, v1, v1, v2, v3}, Lk/b;->C(Landroidx/compose/ui/graphics/vector/PathBuilder;FFFF)V
+
+    const v1, 0x40433333    # 3.05f
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    invoke-virtual {v0, v2, v1}, Landroidx/compose/ui/graphics/vector/PathBuilder;->moveTo(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x40a23d71    # 5.07f
+
+    const v2, 0x40c33333    # 6.1f
+
+    invoke-virtual {v0, v1, v2}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineTo(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const/high16 v7, 0x3f800000    # 1.0f
+
+    const/high16 v8, 0x41100000    # 9.0f
+
+    const v3, 0x40666666    # 3.6f
+
+    const v4, 0x40da3d71    # 6.82f
+
+    const v5, 0x400e147b    # 2.22f
+
+    const v6, 0x40f8f5c3    # 7.78f
+
+    move-object v2, v0
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveTo(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x3ffeb852    # 1.99f
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    invoke-virtual {v0, v1, v2}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineToRelative(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v7, 0x40866666    # 4.2f
+
+    const v8, -0x3fceb852    # -2.77f
+
+    const v3, 0x3f9eb852    # 1.24f
+
+    const v4, -0x406147ae    # -1.24f
+
+    const v5, 0x402ae148    # 2.67f
+
+    const v6, -0x3ff5c28f    # -2.16f
+
+    move-object v2, v0
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveToRelative(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x400f5c29    # 2.24f
+
+    invoke-virtual {v0, v1, v1}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineToRelative(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const/high16 v7, 0x40a00000    # 5.0f
+
+    const/high16 v8, 0x41500000    # 13.0f
+
+    const v3, 0x40f9eb85    # 7.81f
+
+    const v4, 0x412e3d71    # 10.89f
+
+    const v5, 0x40c8a3d7    # 6.27f
+
+    const v6, 0x413bae14    # 11.73f
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveTo(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x3c23d70a    # 0.01f
+
+    invoke-virtual {v0, v1}, Landroidx/compose/ui/graphics/vector/PathBuilder;->verticalLineToRelative(F)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x40dfae14    # 6.99f
+
+    const/high16 v2, 0x41700000    # 15.0f
+
+    invoke-virtual {v0, v1, v2}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineTo(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v7, 0x409d70a4    # 4.92f
+
+    const v8, -0x3ffc28f6    # -2.06f
+
+    const v3, 0x3fae147b    # 1.36f
+
+    const v4, -0x4051eb85    # -1.36f
+
+    const v5, 0x4048f5c3    # 3.14f
+
+    const v6, -0x3ffd70a4    # -2.04f
+
+    move-object v2, v0
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveToRelative(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x4197d70a    # 18.98f
+
+    const/high16 v2, 0x41a00000    # 20.0f
+
+    invoke-virtual {v0, v1, v2}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineTo(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x3fa28f5c    # 1.27f
+
+    const v2, -0x405eb852    # -1.26f
+
+    invoke-virtual {v0, v1, v2}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineToRelative(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const v1, 0x40528f5c    # 3.29f
+
+    const v2, 0x3fe51eb8    # 1.79f
+
+    const v3, 0x40433333    # 3.05f
+
+    const/high16 v4, 0x40000000    # 2.0f
+
+    invoke-static {v0, v1, v2, v4, v3}, Lk/b;->v(Landroidx/compose/ui/graphics/vector/PathBuilder;FFFF)V
+
+    const/high16 v1, 0x41880000    # 17.0f
+
+    const/high16 v2, 0x41100000    # 9.0f
+
+    invoke-virtual {v0, v2, v1}, Landroidx/compose/ui/graphics/vector/PathBuilder;->moveTo(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const/high16 v1, 0x40400000    # 3.0f
+
+    invoke-virtual {v0, v1, v1}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineToRelative(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const/high16 v1, -0x3fc00000    # -3.0f
+
+    const/high16 v2, 0x40400000    # 3.0f
+
+    invoke-virtual {v0, v2, v1}, Landroidx/compose/ui/graphics/vector/PathBuilder;->lineToRelative(FF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    const/high16 v7, -0x3f400000    # -6.0f
+
+    const/4 v8, 0x0
+
+    const v3, -0x402ccccd    # -1.65f
+
+    const v4, -0x402b851f    # -1.66f
+
+    const v5, -0x3f751eb8    # -4.34f
+
+    const v6, -0x402b851f    # -1.66f
+
+    move-object v2, v0
+
+    invoke-virtual/range {v2 .. v8}, Landroidx/compose/ui/graphics/vector/PathBuilder;->curveToRelative(FFFFFF)Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    invoke-virtual {v0}, Landroidx/compose/ui/graphics/vector/PathBuilder;->close()Landroidx/compose/ui/graphics/vector/PathBuilder;
+
+    invoke-virtual {v0}, Landroidx/compose/ui/graphics/vector/PathBuilder;->getNodes()Ljava/util/List;
+
+    move-result-object v14
+
+    const/16 v28, 0x3800
+
+    const/16 v29, 0x0
+
+    const/high16 v18, 0x3f800000    # 1.0f
+
+    const/high16 v20, 0x3f800000    # 1.0f
+
+    const/16 v19, 0x0
+
+    const/high16 v21, 0x3f800000    # 1.0f
+
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    const/16 v25, 0x0
+
+    const/16 v26, 0x0
+
+    const/16 v27, 0x0
+
+    const-string v16, ""
+
+    invoke-static/range {v13 .. v29}, Landroidx/compose/ui/graphics/vector/ImageVector$Builder;->addPath-oIyEayM$default(Landroidx/compose/ui/graphics/vector/ImageVector$Builder;Ljava/util/List;ILjava/lang/String;Landroidx/compose/ui/graphics/Brush;FLandroidx/compose/ui/graphics/Brush;FFIIFFFFILjava/lang/Object;)Landroidx/compose/ui/graphics/vector/ImageVector$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroidx/compose/ui/graphics/vector/ImageVector$Builder;->build()Landroidx/compose/ui/graphics/vector/ImageVector;
+
+    move-result-object v0
+
+    sput-object v0, Landroidx/compose/material/icons/filled/WifiOffKt;->_wifiOff:Landroidx/compose/ui/graphics/vector/ImageVector;
+
+    invoke-static {v0}, Lkotlin/jvm/internal/o;->d(Ljava/lang/Object;)V
+
+    return-object v0
+.end method

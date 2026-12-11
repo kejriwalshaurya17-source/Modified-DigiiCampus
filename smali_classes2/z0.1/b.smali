@@ -1,0 +1,6 @@
+.class public interface abstract Lz0/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LB2/a;

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>latest_version_code</key>
+        <value>1</value>
+    </entry>
+    <entry>
+        <key>latest_version_name</key>
+        <value>1.0</value>
+    </entry>
+    <entry>
+        <key>update_apk_url</key>
+        <value />
+    </entry>
+    <entry>
+        <key>update_message</key>
+        <value>A new version is available with improvements and bug fixes.</value>
+    </entry>
+    <entry>
+        <key>force_update</key>
+        <value>false</value>
+    </entry>
+</defaultsMap>
